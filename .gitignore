@@ -1,0 +1,14 @@
+*.pt
+models/
+*output*
+*videos*
+sampled_frames/
+*.json
+*.csv
+*.txt
+*.log
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp

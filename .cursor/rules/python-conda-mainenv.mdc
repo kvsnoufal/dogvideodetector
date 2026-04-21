@@ -1,0 +1,14 @@
+---
+description: Use conda mainenv for Python in this project
+alwaysApply: true
+---
+
+# Python environment
+
+Run all Python commands, installs, and scripts in this repo with:
+
+```bash
+conda activate mainenv
+```
+
+Use `mainenv` (not other conda envs) unless the user specifies otherwise.
